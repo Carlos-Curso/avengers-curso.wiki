@@ -5,4 +5,4 @@ Hola mundo
 
 ### Mas informacion
 
-Escribame aqui
+Escribame aqui [Contact](instalaciones)
